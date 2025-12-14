@@ -1,0 +1,63 @@
+.
+├── .github/
+│ ├── workflows/
+│ │ ├── ci.yml
+│ │ ├── cd.yml
+│ │ ├── security-scan.yml
+│ │ └── release.yml
+│ ├── CODEOWNERS
+│ └── PULL_REQUEST_TEMPLATE.md
+│
+├── docs/
+│ ├── product/
+│ │ ├── vision.md
+│ │ ├── strategy.md
+│ │ ├── roadmap.md
+│ │ ├── metrics.md
+│ │ └── pricing.md
+│ │
+│ ├── architecture/
+│ │ ├── system-overview.md
+│ │ ├── data-flow.md
+│ │ ├── scalability.md
+│ │ ├── security.md
+│ │ └── tradeoffs.md
+│ │
+│ ├── adr/
+│ │ ├── 0001-tech-stack.md
+│ │ ├── 0002-auth.md
+│ │ ├── 0003-data-storage.md
+│ │ └── 0004-observability.md
+│ │
+│ └── compliance/
+│ ├── gdpr.md
+│ ├── soc2.md
+│ └── threat-model.md
+│
+├── api/
+│ ├── openapi.yaml
+│ └── README.md
+│
+├── services/
+│ ├── auth-service/
+│ ├── core-service/
+│ └── analytics-service/
+│
+├── infra/
+│ ├── terraform/
+│ ├── kubernetes/
+│ └── environments/
+│
+├── scripts/
+│ ├── seed-data.sh
+│ ├── load-test.sh
+│ └── migrate.sh
+│
+├── tests/
+│ ├── unit/
+│ ├── integration/
+│ └── e2e/
+│
+├── SECURITY.md
+├── CONTRIBUTING.md
+└── README.md
